@@ -1,0 +1,184 @@
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #64748b;
+  --border: #e2e8f0;
+
+  --primary: #4f46e5;
+  --danger: #ef4444;
+
+  --high: #ef4444;
+  --medium: #f59e0b;
+  --low: #22c55e;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+article {
+  width: 100%;
+  max-width: 480px;
+  background: var(--card);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* Priority border */
+.priority-high { border-left: 5px solid var(--high); }
+.priority-medium { border-left: 5px solid var(--medium); }
+.priority-low { border-left: 5px solid var(--low); }
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+h3 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+h3.completed {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+
+/* Description */
+p {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.collapsed {
+  max-height: 50px;
+  overflow: hidden;
+}
+
+/* Expand button */
+#expandBtn {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Meta */
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+#status {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.overdue {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+/* Tags */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+li {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#editBtn {
+  background: var(--primary);
+  color: white;
+}
+
+#deleteBtn {
+  background: var(--danger);
+  color: white;
+}
+
+/* Edit form */
+#editMode {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#editMode.active {
+  display: flex;
+}
+
+input, textarea, select {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+textarea {
+  min-height: 80px;
+}
+
+#saveBtn {
+  background: #22c55e;
+  color: white;
+  margin-top: 10px;
+}
+
+#cancelBtn {
+  background: #e5e7eb;
+}
+
+/* Utility */
+.hidden {
+  display: none;
+}
